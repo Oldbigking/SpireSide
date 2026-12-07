@@ -1,0 +1,338 @@
+[
+  {
+    "tag": "weights-v7",
+    "name": "defect_main_v165018.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v7/defect_main_v165018.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/778725091",
+    "sha256": "380b5360ab39a7ac202cafd8c353646c64645bb7b3b9143519454f9cba1056b5"
+  },
+  {
+    "tag": "weights-v7",
+    "name": "regent_ema_v54603.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v7/regent_ema_v54603.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/778725090",
+    "sha256": "8244d56d62f8723f2bc3467a0d1ba6a5eac987aff002bdca28fa2407ea7b9161"
+  },
+  {
+    "tag": "weights-v6",
+    "name": "ironclad_ema_v24782.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v6/ironclad_ema_v24782.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777110643",
+    "sha256": "78ba58312335b1a49823fdaf6aa263ee46f9dae46b5d4753bc609eb671588f20"
+  },
+  {
+    "tag": "weights-v6",
+    "name": "ironclad_raw_v24782.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v6/ironclad_raw_v24782.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777110623",
+    "sha256": "70d81f8277ab0daf1940d2da2f1e59ab10ebe4ecf87fc40a6060d80f2b343ad3"
+  },
+  {
+    "tag": "weights-v6",
+    "name": "MANIFEST_v6.json",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v6/MANIFEST_v6.json",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777110644",
+    "sha256": "98ad59897d42c9aa2a80f1ab7bff56e7b3b56ab9a40db192d0cd9ae5fd08399f"
+  },
+  {
+    "tag": "weights-v6",
+    "name": "necrobinder_raw_v25875.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v6/necrobinder_raw_v25875.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777110627",
+    "sha256": "587be7c75b4b19ecc2c8694894e12dc122d5db0da0a0738f94a07749a9d8d674"
+  },
+  {
+    "tag": "weights-v6",
+    "name": "SHA256SUMS_v6.txt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v6/SHA256SUMS_v6.txt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777110625",
+    "sha256": "f7f4ec23afd2d64eff8725c8feb6a5c7e7f436ed4cf5ee4dbcd64a0f68a8cb3b"
+  },
+  {
+    "tag": "weights-v5",
+    "name": "fool_ema_v24181.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v5/fool_ema_v24181.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777110020",
+    "sha256": "6ea4fdc5fbb49cb61558f45269a3b2194b54b9dce5969662bc64745a0e99241d"
+  },
+  {
+    "tag": "weights-v5",
+    "name": "MANIFEST_v5.json",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v5/MANIFEST_v5.json",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777110017",
+    "sha256": "9fa5c5eb6004e60b97e8d86404057d1399a2d0eb9c26bbcd07c6af8f664129c0"
+  },
+  {
+    "tag": "weights-v5",
+    "name": "SHA256SUMS_v5.txt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v5/SHA256SUMS_v5.txt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777110016",
+    "sha256": "0a52ed396d86462e12559f921de915d11ad2ca53803db542965275ee44e66c1d"
+  },
+  {
+    "tag": "weights-v4",
+    "name": "silent_combat_outcome_heads_v26428.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v4/silent_combat_outcome_heads_v26428.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777109182",
+    "sha256": "8884c30f3d9eed258b5d468bf210ca0d80f5362eabf85596d4eb7068e1cb0c18"
+  },
+  {
+    "tag": "weights-v4",
+    "name": "silent_ema_v26428.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v4/silent_ema_v26428.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777109183",
+    "sha256": "800b8cc293d834661c890deb72fc7940ed85766e767e58a84cdd5495b6d85d82"
+  },
+  {
+    "tag": "weights-v4",
+    "name": "silent_raw_v26428.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v4/silent_raw_v26428.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777109185",
+    "sha256": "7fdcc59ed00c7bc217ee04e3ea2e7006e3cdc881ca31a2b75455b60b4725a6ad"
+  },
+  {
+    "tag": "weights-v3",
+    "name": "silent_combat_outcome_heads_v24721.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v3/silent_combat_outcome_heads_v24721.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777108356",
+    "sha256": "9df58b0970aa40a995f811511ae6514cdba481f00b481754b543cd86e19f14d6"
+  },
+  {
+    "tag": "weights-v3",
+    "name": "silent_ema_v24721.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v3/silent_ema_v24721.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777108355",
+    "sha256": "e595b7428518942b312b157058b69e6050ed6702aa275deee5d14955f8467a3e"
+  },
+  {
+    "tag": "weights-v3",
+    "name": "silent_raw_v24721.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v3/silent_raw_v24721.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777108352",
+    "sha256": "4a29e25e0cf65503434712e12d3ec8b885231f5d670a7f22c945995430ed77d6"
+  },
+  {
+    "tag": "weights-v2",
+    "name": "regent_student_e8.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v2/regent_student_e8.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777107318",
+    "sha256": "744256ed7049691f0e25c61d58f892d244cecc92ad34ec864c81dd21776c478d"
+  },
+  {
+    "tag": "weights-v2",
+    "name": "silent_combat_outcome_heads_v24620.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v2/silent_combat_outcome_heads_v24620.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777107319",
+    "sha256": "de1841a650a3724cd550c22b9ffddb9fb13230689c9849cc445281fbbf4e17bf"
+  },
+  {
+    "tag": "weights-v2",
+    "name": "silent_ema_v24620.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v2/silent_ema_v24620.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777107320",
+    "sha256": "834381aed1a696d29ec72866d13f23102aaf398214b6a4e3ca418c9156730ae1"
+  },
+  {
+    "tag": "weights-v2",
+    "name": "silent_raw_v24620.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v2/silent_raw_v24620.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777107321",
+    "sha256": "1bed3f75f896c098364a2da85af5691a4c53e2678a929076b705473e16f00ce2"
+  },
+  {
+    "tag": "weights-v1",
+    "name": "aux_buildvalue_run6.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v1/aux_buildvalue_run6.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777099389",
+    "sha256": "a7dc453f3ca220da1fe4e7765bb537c1d41e2ade3ed1b5c5caa48944de738934"
+  },
+  {
+    "tag": "weights-v1",
+    "name": "main_v168398.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v1/main_v168398.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777099386",
+    "sha256": "37d692b65fcdbe1225ba3880131e3719373c10c5211fd972b1ab396d6fcef270"
+  },
+  {
+    "tag": "weights-v1",
+    "name": "milestone_v044820.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v1/milestone_v044820.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777099387",
+    "sha256": "ccdaf73df16ff209020853624b9c6f6fe42e6ebfe31c276fedea9df5d5e31fa1"
+  },
+  {
+    "tag": "weights-v1",
+    "name": "milestone_v063680.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v1/milestone_v063680.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777099385",
+    "sha256": "2a9bacf3f5cf4d08b316d1a98d5deee8633a1696ed664be46f2140efce17d870"
+  },
+  {
+    "tag": "weights-v1",
+    "name": "milestone_v084667.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v1/milestone_v084667.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777099390",
+    "sha256": "52e14399af1bc2bdd2342431daeed9b490e261d67d63494e100ce16231a8691d"
+  },
+  {
+    "tag": "weights-v1",
+    "name": "milestone_v103049.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v1/milestone_v103049.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777099532",
+    "sha256": "8866aa0a62a949fef8f4469cc5845f87a73c6a56e70d24ccce42582e35a1e838"
+  },
+  {
+    "tag": "weights-v1",
+    "name": "milestone_v117152.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v1/milestone_v117152.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777100392",
+    "sha256": "5ec52b2aa4aabe0d51f39fc4b6a37f7ffdf8c9ee3c4647ffc9e9e9a66bfbad4e"
+  },
+  {
+    "tag": "weights-v1",
+    "name": "milestone_v128517_ema.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v1/milestone_v128517_ema.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777100439",
+    "sha256": "1adad8e919f9a55707e899baed8dcafaaeee1397297b91e83bbf7c8d81ff3b7d"
+  },
+  {
+    "tag": "weights-v1",
+    "name": "milestone_v134704.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v1/milestone_v134704.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777100442",
+    "sha256": "ff98f7ebc90c6c02b10327f716ebcbf1875842fbe280853ce7a1b2e13f7eafcf"
+  },
+  {
+    "tag": "weights-v1",
+    "name": "milestone_v141229.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v1/milestone_v141229.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777100863",
+    "sha256": "801971ecffca0e366cc0c52ab47221fb09de128c305d6d3007fe3660ef83962e"
+  },
+  {
+    "tag": "weights-v1",
+    "name": "milestone_v156880.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v1/milestone_v156880.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777101008",
+    "sha256": "72cba5352a1f3bfb34026465d1b457f24a804564d764fc111dcf68a8b82b2c72"
+  },
+  {
+    "tag": "weights-v1",
+    "name": "student_e_v165018.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/weights-v1/student_e_v165018.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777101533",
+    "sha256": "f51545673c578e0d2970a3cf1fd5cb47fd894bc4bbbdcfe962c2b472828ac44e"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v130978.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v130978.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777102269",
+    "sha256": "4983a9cc089a8c21893d4ceb9449587e316a2fad21d7167f36b62ca564f74703"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v134704.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v134704.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777102300",
+    "sha256": "3bbe980cb1a029305bd2f5cfc015bad844e39eecd58817d8abd45f03f7109077"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v138251.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v138251.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777102270",
+    "sha256": "c6f2317e0d4b463362e22071e2427c71589f986d151365f05ed01a5f7df3750f"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v141980.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v141980.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777102302",
+    "sha256": "85281972a892d560414aebf9878feac734d00710ad327653b25b5f4a0d47c9e3"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v143097.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v143097.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777102304",
+    "sha256": "5635e07cd672bdfe836701c6f33da811dd664aa542828fa9e787b229c6c9abd8"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v145449.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v145449.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777103940",
+    "sha256": "9d661d2f81d7cd0d108631eb86c58acbef9fec515cc0610769c7f344438fd1a1"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v146824.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v146824.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777104006",
+    "sha256": "af428b8d2a54e4841035a1112457f978bf1bea71eb70e2ca9843ea002283e0ed"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v148300.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v148300.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777104013",
+    "sha256": "3d04de2421f8c3dd4a53c4e7c5bfce145cefc30d038623cd790ebf726c275f2a"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v149700_20261102_2330.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v149700_20261102_2330.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777104022",
+    "sha256": "cd8346447c1a7f8cd2b541032309e4d74de5fb45d596cd302d7995af2c99b7ab"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v150216.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v150216.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777104021",
+    "sha256": "61947d7fa35f0d39df278adfb29dd51cf4616e47d0be3753f1eb392858f58f99"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v150632.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v150632.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777105022",
+    "sha256": "01fbaccfab324ee5ed9b817303d17f0856f9aec72306f8cbe2dd0a63e32499bd"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v151094.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v151094.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777105408",
+    "sha256": "625c1184c59f8ad4ace3e238936031b820327bc4a24c6d36f3e4617b9f86c486"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v151414.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v151414.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777105430",
+    "sha256": "c6c2716fc4ddcab227cfa876655d48267ac30b1571765990fff84971fe27a405"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v152822.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v152822.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777105451",
+    "sha256": "55d0f23911977b683f3acaee65b6570dc3e9b6f84b534a5971ba5b5a43d77f63"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v153877.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v153877.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777105462",
+    "sha256": "6ae1fb89a5a3c1daaa4915e7383ab037704ec1fd8db0d188d972a357f967ca94"
+  },
+  {
+    "tag": "teacher-pool-v1",
+    "name": "teacher_v156880.pt",
+    "url": "https://github.com/hmty-CHEN/AlphaDefect-Public/releases/download/teacher-pool-v1/teacher_v156880.pt",
+    "api": "https://api.github.com/repos/hmty-CHEN/AlphaDefect-Public/releases/assets/777106433",
+    "sha256": "c820df9bf92606f5e63411afee4ce68148af82fcaa04a8614206045d1a5bba3b"
+  }
+]

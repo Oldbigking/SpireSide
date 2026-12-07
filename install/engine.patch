@@ -1,0 +1,63 @@
+--- a/engine/Sts2Headless/Server.cs
++++ b/engine/Sts2Headless/Server.cs
+@@ -177,6 +177,36 @@
+                     if (!req.TryGetProperty("slot", out _)) CloneSlots.Clear();
+                     reply = System.Text.Encoding.UTF8.GetBytes($"{{\"dropped\":{dropped},\"slots\":{CloneSlots.Count}}}");
+                 }
++                else if (op == "room_player")
++                {
++                    if (run == null || decision?.Kind != DecisionKind.Map) throw new InvalidOperationException("Expected map before room");
++                    var me = RunSession.State.Players[0];
++                    var player = System.Text.Json.Nodes.JsonNode.Parse(Snapshot.Player(me))!;
++                    var seen = req.GetProperty("player");
++                    if (seen.GetProperty("character_id").GetString() != player["character_id"]!.GetValue<string>()) throw new ArgumentException("Role mismatch");
++                    bool changed = false;
++                    foreach (var key in new [] {"current_hp","max_hp","gold","deck","potions","relics","max_potion_slot_count","max_energy","base_orb_slot_count"})
++                    {
++                        if (!seen.TryGetProperty(key,out var field)) continue;
++                        var value = System.Text.Json.Nodes.JsonNode.Parse(field.GetRawText());
++                        if (System.Text.Json.Nodes.JsonNode.DeepEquals(player[key], value)) continue;
++                        player[key] = value;
++                        changed = true;
++                    }
++                    if (changed) Snapshot.Restore(me, player.ToJsonString());
++                    reply = System.Text.Encoding.UTF8.GetBytes(changed ? "true" : "false");
++                }
++                else if (op == "observed_reward")
++                {
++                    if (run == null || decision == null || decision.Kind == DecisionKind.Combat) throw new InvalidOperationException("reward sync outside combat only");
++                    var me = RunSession.State.Players[0];
++                    var player = System.Text.Json.Nodes.JsonNode.Parse(Snapshot.Player(me))!;
++                    var card = req.GetProperty("card").GetString()!;
++                    if (!System.Text.RegularExpressions.Regex.IsMatch(card, "^CARD[.][A-Z_0-9]+$")) throw new ArgumentException("card");
++                    player["deck"]!.AsArray().Add(new System.Text.Json.Nodes.JsonObject { ["id"] = card, ["floor_added_to_deck"] = RunSession.State.TotalFloor });
++                    Snapshot.Restore(me, player.ToJsonString());
++                    reply = System.Text.Encoding.UTF8.GetBytes(Snapshot.Player(me));
++                }
+                 else if (op == "player")
+                 {
+                     // 牌组前瞻用（tools/lookahead_eval.py）：当前玩家快照（同 Snapshot.Player）与当前幕，UTF-8 JSON，不走一步、不编码观测
+--- a/engine/Sts2Headless/Engine/RewardsFlow.cs
++++ b/engine/Sts2Headless/Engine/RewardsFlow.cs
+@@ -99,7 +99,7 @@
+                 continue;
+             }
+             // 无负面遗物自动拿（决策记录 162）：拿了不会比不拿差；“多选一”联动组里的不算（拿哪件仍是决策）
+-            if (AutoRelics && PendingFreeRelic(set, attempted) is { } relic)
++            if (AutoRelics && set.Rewards.OfType<RelicReward>().Count() <= 1 && PendingFreeRelic(set, attempted) is { } relic)
+             {
+                 attempted.Add(relic);
+                 await sync.SelectLocalReward(relic);
+@@ -130,3 +130,4 @@
+     static Reward? PendingGold(RewardsSet set, HashSet<Reward> attempted) =>
+         set.Rewards.FirstOrDefault(r => r is GoldReward && !r.SuccessfullySelected && !attempted.Contains(r));
+ }
++
+--- a/engine/Sts2Headless/Engine/RunSession.cs
++++ b/engine/Sts2Headless/Engine/RunSession.cs
+@@ -1034,3 +1034,5 @@
+         return point == null ? new[] { map.StartingMapPoint } : MapTravel.GetTravelablePointsFrom(s, point);
+     }
+ }
++
++
