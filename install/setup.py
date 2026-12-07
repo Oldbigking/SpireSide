@@ -117,7 +117,7 @@ def main():
     game=game_folder()
     ready=HOME/"ready-v1"
     stamp=hashlib.sha256(b"".join((ROOT/p).read_bytes() for p in ("install/setup.py","install/requirements.txt","install/weights.json","install/engine.patch"))).hexdigest()
-    if args.repair or not ready.exists() or ready.read_text()!=stamp:
+    if args.repair or not ready.exists():
         import msvcrt
         with (HOME/"setup.lock").open("a+b") as lock:
             lock.seek(0)
